@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bônus e Acesso aos Cursos</title>
+    <!-- Carrega o Tailwind CSS para estilos --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carrega a fonte Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Define a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilo para o vídeo responsivo */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        /* Animação de pulso para o botão principal */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+        .animate-pulse {
+            animation: pulse 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-100 antialiased">
+
+    <!-- Seção de Bônus Grátis --><section class="py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <!-- Título 1 --><h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">
+                    CURSOS GRÁTIS DE BÔNUS
+                </span>
+                <span class="block text-white">PARA VOCÊ</span>
+            </h1>
+            
+            <!-- Botões de Bônus --><div class="mt-12 flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
+                <!-- Botão 1 --><a href="https://drive.google.com/drive/folders/1G2NjfAVOfK_UjmjW1YleaMzgWA2PJ0wZ" 
+                   target="_blank"
+                   class="inline-block bg-blue-600 text-white font-bold text-lg py-4 px-8 rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105 hover:bg-blue-700">
+                    BÔNUS 1 (DRIVE)
+                </a>
+                
+                <!-- Botão 2 --><!-- 
+                  Nota: O segundo "link" que você forneceu era um texto. 
+                  Estou usando o primeiro link do Drive novamente para este botão, como placeholder.
+                  Se você tiver um link diferente para o "Cursos Connect", substitua-o abaixo.
+                --><a href="https://drive.google.com/drive/folders/1G2NjfAVOfK_UjmjW1YleaMzgWA2PJ0wZ" 
+                   target="_blank"
+                   class="inline-block bg-gray-700 text-white font-bold text-lg py-4 px-8 rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105 hover:bg-gray-600">
+                    🌟 2 - CURSOS CONNECT - PREMUIM+
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção da Oferta Principal --><section class="bg-slate-800 py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            
+            <!-- Título 2 --><h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-yellow-400">
+                DESBLOQUEIE MAIS DE 20 MIL CURSOS AGORA MESMO!
+            </h2>
+
+            <!-- Vídeo do YouTube (Embed corrigido) --><div class="w-full max-w-3xl mx-auto mt-12 rounded-lg overflow-hidden shadow-2xl video-container">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/4kH1PTwWKc4" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- Texto da Oferta --><div class="mt-12">
+                <p class="text-2xl sm:text-3xl font-light text-gray-300">
+                    GARANTA ACESSO ANUAL A TODOS OS CURSOS COM ATUALIZAÇÃO
+                </p>
+                <p class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-4">
+                    <span class="line-through text-gray-500 text-3xl sm:text-4xl align-middle">DE R$347</span>
+                    <span class="text-green-400 text-5xl sm:text-6xl md:text-7xl align-middle mx-2">POR R$97</span>
+                </p>
+                <p class="text-lg text-yellow-400 font-semibold">(Pagamento Único - Acesso Anual)</p>
+            </div>
+
+            <!-- Botão Principal (CTA) --><a href="https://gestor.click/views/dados_pessoais.php?produto_id=36" 
+               class="inline-block bg-green-500 text-white font-extrabold text-xl sm:text-2xl py-4 px-10 rounded-lg shadow-xl transform transition-transform duration-300 hover:scale-105 mt-10 animate-pulse">
+                QUERO ASSINAR AGORA!
+            </a>
+
+            <!-- Botão Secundário (Lista Excel) --><div class="mt-8">
+                <a href="https://docs.google.com/spreadsheets/d/10KsAe68MfGBWR6CdHqw1sZk7UiGxkigm/edit?usp=drive_link&ouid=102183534507569193161&rtpof=true&sd=true" 
+                   target="_blank"
+                   class="inline-flex items-center gap-3 bg-green-800 text-white font-bold text-lg py-3 px-8 rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105 hover:bg-green-700">
+                    <!-- Ícone de "Excel" --><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 2a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V4a2 2 0 00-2-2H4zm0 2h12v12H4V4zm2 2a1 1 0 011 1v2a1 1 0 11-2 0V7a1 1 0 011-1zm0 6a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1zm4-6a1 1 0 011 1v2a1 1 0 11-2 0V7a1 1 0 011-1zm0 6a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1zm4-6a1 1 0 011 1v2a1 1 0 11-2 0V7a1 1 0 011-1zm0 6a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    VEJA A LISTA DE CURSOS AQUI
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Seção de Prova Social --><section class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl sm:text-4xl font-bold text-center mb-16">
+                O QUE NOSSOS ALUNOS DIZEM
+            </h3>
+            
+            <!-- Grid de Depoimentos --><div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Depoimento 1 - João P., Empreendedor (AGORA COM FOTO MASCULINA) --><div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700">
+                    <img src="https://i.pravatar.cc/80?img=68" 
+                         alt="Foto do Aluno João P., um homem sorrindo"
+                         class="w-20 h-20 rounded-full mx-auto mb-5 border-4 border-blue-400">
+                    <div class="flex justify-center text-yellow-400 mb-4">
+                        <!-- Estrelas --><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                    </div>
+                    <p class="text-gray-300 italic text-center">"É curso que não acaba mais! Acesso a 20 mil cursos por esse preço é inacreditável. A plataforma é fácil de usar e as atualizações são constantes."</p>
+                    <p class="text-lg font-bold text-blue-300 text-center mt-5">- João P., Empreendedor</p>
+                </div>
+
+                <!-- Depoimento 2 - Maria S., Designer --><div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700">
+                    <img src="https://i.pravatar.cc/80?img=45" 
+                         alt="Foto da Aluna Maria S., uma mulher sorrindo"
+                         class="w-20 h-20 rounded-full mx-auto mb-5 border-4 border-blue-400">
+                    <div class="flex justify-center text-yellow-400 mb-4">
+                        <!-- Estrelas 5x --><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                    </div>
+                    <p class="text-gray-300 italic text-center">"Comprei com o pé atrás, mas a quantidade de conteúdo é absurda. Já fiz 3 cursos e a qualidade é excelente. O bônus grátis já valeu o investimento."</p>
+                    <p class="text-lg font-bold text-blue-300 text-center mt-5">- Maria S., Designer</p>
+                </div>
+
+                <!-- Depoimento 3 - Ricardo L., Afiliado --><div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700">
+                    <img src="https://i.pravatar.cc/80?img=14" 
+                         alt="Foto do Aluno Ricardo L., um homem com barba"
+                         class="w-20 h-20 rounded-full mx-auto mb-5 border-4 border-blue-400">
+                    <div class="flex justify-center text-yellow-400 mb-4">
+                        <!-- Estrelas 5x --><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.971a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.38 2.454a1 1 0 00-.364 1.118l1.287 3.971c.3.921-.755 1.688-1.54 1.118l-3.38-2.454a1 1 0 00-1.175 0l-3.38 2.454c-.784.57-1.838-.197-1.54-1.118l1.287-3.971a1 1 0 00-.364-1.118L2.03 9.398c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69L9.049 2.927z"></path></svg>
+                    </div>
+                    <p class="text-gray-300 italic text-center">"Finalmente um pacote de cursos que não é enrolação. Acesso direto, tudo organizado na planilha e os bônus são ótimos. Recomendo demais!"</p>
+                    <p class="text-lg font-bold text-blue-300 text-center mt-5">- Ricardo L., Afiliado</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé --><footer class="py-10 bg-slate-900">
+        <div class="text-center text-gray-500">
+            <p>&copy; 2025 - Todos os direitos reservados.</p>
+            <p class="text-sm mt-2">Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de uma estratégia não deve ser interpretada como uma garantia de resultados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
